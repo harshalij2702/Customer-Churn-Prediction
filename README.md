@@ -1,11 +1,11 @@
 # Customer Churn Prediction
 
-## 📌 Project Overview
+## Project Overview
 This project predicts customer churn using machine learning techniques. It helps businesses identify customers who are likely to leave the service.
 
 ---
 
-## 🔧 Technologies Used
+##  Technologies Used
 - Python
 - Pandas
 - Scikit-learn
@@ -14,7 +14,7 @@ This project predicts customer churn using machine learning techniques. It helps
 
 ---
 
-## 📊 Tasks Performed
+##  Tasks Performed
 - Data Preparation
 - Exploratory Data Analysis (EDA)
 - Customer Segmentation
@@ -25,24 +25,24 @@ This project predicts customer churn using machine learning techniques. It helps
 
 ---
 
-## 📈 Model Performance
+##  Model Performance
 - Accuracy: (write your value here)
 - AUC Score: (write your value here)
 
 ---
 
-## 📷 Output Graphs
+##  Output Graphs
 ### ROC Curve
 ![ROC Curve](outputs/roc_curve.png)
 
 ---
 
-## 💡 Business Insights
+##  Business Insights
 - Customers with low tenure are more likely to churn
 - Month-to-month contracts increase churn
 - High monthly charges lead to higher churn
 
 ---
 
-## 🎯 Conclusion
+##  Conclusion
 This model helps businesses take proactive actions to reduce churn and improve customer retention.
